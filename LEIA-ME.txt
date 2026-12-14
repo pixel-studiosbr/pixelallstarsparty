@@ -1,0 +1,6 @@
+Pixel All Stars Party V33 — PWA + Pixel ID
+Publique index.html, pixel-sdk.js, sw.js, manifest.webmanifest e as pastas assets/, music/ e icons/ na raiz do repositório. Não publique arquivos TXT se não desejar.
+Substitua somente spec e approved nas regras do Firebase (preserve outros jogos). all-stars já consta em known nas regras originais.
+Abra pelo GitHub Pages (HTTPS) ou servidor localhost. Não abra o HTML sozinho. Os recursos são armazenados em cache conforme acessados; o primeiro uso de cada recurso exige conexão. Login e sincronização precisam de internet.
+Conquistas pertencem a J1, inclusive em partidas com vários humanos. Empates com pontuação positiva contam como vitória em minigames; empates no primeiro lugar do tabuleiro contam como vitória. Os contadores parciais são locais, as medalhas desbloqueadas sincronizam com o Pixel ID. Entre antes de iniciar a partida. Demonstrações não contam.
+Para baixar todos os recursos de uma vez (cerca de 62 MB), abra Pixel ID ou Conquistas e selecione Preparar jogo offline. Aguarde a confirmação; o armazenamento depende do espaço disponível e das políticas do navegador.

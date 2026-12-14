@@ -1,0 +1,57 @@
+all_stars_01 | bronze | Primeiro festival — Conclua 1 partida de tabuleiro.
+all_stars_02 | bronze | Festa em andamento — Conclua 3 partidas de tabuleiro.
+all_stars_03 | bronze | Primeira coroa — Vença 1 partida de tabuleiro.
+all_stars_04 | bronze | Hora do minigame — Conclua 5 minigames jogáveis.
+all_stars_05 | bronze | Cinco vitórias — Vença 5 minigames.
+all_stars_06 | bronze | Explorador de desafios — Conclua 5 minigames diferentes.
+all_stars_07 | bronze | Roteiro de festa — Conclua partidas em 3 mapas diferentes.
+all_stars_08 | bronze | Elenco em ação — Conclua partidas com 3 personagens diferentes.
+all_stars_09 | bronze | Cofrinho de ouro — Ganhe 100 moedas em partidas concluídas.
+all_stars_10 | bronze | Bolsa de surpresas — Use 10 itens em partidas concluídas.
+all_stars_11 | bronze | Céu estrelado — Some 10 Pixel Stars em partidas concluídas.
+all_stars_12 | bronze | Aquecimento — Conclua 5 minigames no modo livre.
+all_stars_13 | bronze | Festa em companhia — Conclua uma partida com 2 ou mais jogadores humanos.
+all_stars_14 | bronze | Caçador de estrelas — Vença o minigame Chuva de Estrelas.
+all_stars_15 | bronze | Sobrevivente cósmico — Vença o minigame Fuja dos Meteoros.
+all_stars_16 | bronze | Rei da pista — Vença o minigame Corrida Maluca.
+all_stars_17 | bronze | Pescador de pixels — Vença o minigame Pescaria Pixel.
+all_stars_18 | bronze | Artista da festa — Vença o minigame Guerra de Tinta.
+all_stars_19 | bronze | Estouro colorido — Vença o minigame Festival de Balões.
+all_stars_20 | bronze | Entrega perfeita — Vença o minigame Entrega Expressa.
+all_stars_21 | bronze | Patins de ouro — Vença o minigame Patinação Maluca.
+all_stars_22 | bronze | Dono da arena — Vença o minigame Rei da Plataforma.
+all_stars_23 | bronze | Salto campeão — Vença o minigame Pula-Pula.
+all_stars_24 | bronze | Chef do festival — Vença o minigame Cozinha Caótica.
+all_stars_25 | bronze | Jardineiro de elite — Vença o minigame Jardim Encantado.
+all_stars_26 | bronze | Guardião das chamas — Vença o minigame Labirinto das Chamas.
+all_stars_27 | bronze | Cesta campeã — Vença o minigame Cesta de Frutas.
+all_stars_28 | bronze | Tesouro encontrado — Vença o minigame Caça ao Tesouro.
+all_stars_29 | silver | Festival veterano — Conclua 10 partidas de tabuleiro.
+all_stars_30 | silver | Cinco coroas — Vença 5 partidas de tabuleiro.
+all_stars_31 | silver | Maratona de desafios — Conclua 50 minigames.
+all_stars_32 | silver | Colecionador de vitórias — Vença 25 minigames.
+all_stars_33 | silver | Passaporte dos minigames — Conclua os 15 minigames diferentes.
+all_stars_34 | silver | Campeão versátil — Vença os 15 minigames diferentes.
+all_stars_35 | silver | Volta ao universo Pixel — Conclua partidas nos 9 mapas.
+all_stars_36 | silver | Metade do elenco — Conclua partidas com 12 personagens diferentes.
+all_stars_37 | silver | Tesouraria Pixel — Ganhe 1.000 moedas em partidas concluídas.
+all_stars_38 | silver | Estrategista — Use 50 itens em partidas concluídas.
+all_stars_39 | silver | Constelação — Some 60 Pixel Stars em partidas concluídas.
+all_stars_40 | silver | Contra os melhores — Vença 3 partidas solo contra CPUs no difícil.
+all_stars_41 | silver | Dez rodadas de glória — Vença uma partida de 10 rodadas ou mais.
+all_stars_42 | silver | Resistência de campeão — Vença uma partida de 15 rodadas ou mais.
+all_stars_43 | silver | Até o último dado — Conclua uma partida de 20 rodadas.
+all_stars_44 | silver | Herói solitário — Vença 5 partidas solo.
+all_stars_45 | silver | Rei da reunião — Vença 3 partidas com 2 ou mais jogadores humanos.
+all_stars_46 | silver | Treino de mestre — Conclua 30 minigames no modo livre.
+all_stars_47 | silver | Trinca vencedora — Vença 3 minigames consecutivos.
+all_stars_48 | silver | Cinco territórios — Vença partidas em 5 mapas diferentes.
+all_stars_49 | gold | Festival infinito — Conclua 30 partidas de tabuleiro.
+all_stars_50 | gold | Imperador da festa — Vença 15 partidas de tabuleiro.
+all_stars_51 | gold | Centenário dos minigames — Vença 100 minigames.
+all_stars_52 | gold | Domínio dos nove mundos — Vença partidas nos 9 mapas.
+all_stars_53 | gold | Todos os astros — Conclua partidas com os 24 personagens.
+all_stars_54 | gold | Lenda do difícil — Vença 10 partidas solo contra CPUs no difícil.
+all_stars_55 | gold | Grande final — Vença uma partida solo de 20 rodadas contra CPUs no difícil.
+all_stars_56 | gold | Fortuna estelar — Ganhe 5.000 moedas em partidas concluídas.
+all_stars_57 | pixel | Pixel All Star absoluto — Desbloqueie as outras 56 conquistas.
